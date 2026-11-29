@@ -1,7 +1,7 @@
 {
   "qq_number": "319982228",
   "group_number": "734115453",
-  "updated_at": "2026-11-15T06:23:17+00:00",
+  "updated_at": "2026-11-29T15:28:18+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -212,6 +212,13 @@
       "thumb": "默谏-原po病涩-彩.bds_py_26_light_thumb.png",
       "full": "默谏-原po病涩-彩.bds_py_26_light_thumb.png",
       "file_id": "b7df6bfd9c0c78f182b2bbb04ff755c8"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "人偶日记本-原po病涩-融闷闷.bdi",
+      "thumb": "人偶日记本-原po病涩-融闷闷.bdi_py_26_light_thumb.png",
+      "full": "人偶日记本-原po病涩-融闷闷.bdi_py_26_light_thumb.png",
+      "file_id": "0d35e73eff68ce3a1280f9e002bc90b4"
     }
   ]
 }
