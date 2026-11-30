@@ -1,7 +1,7 @@
 {
   "qq_number": "319982228",
   "group_number": "1121789858",
-  "updated_at": "2026-11-30T03:39:15+00:00",
+  "updated_at": "2026-11-30T03:39:41+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -72,6 +72,13 @@
       "thumb": "萌物玉桂狗-原po病涩-融闷.bdi_py_26_light_thumb.png",
       "full": "萌物玉桂狗-原po病涩-融闷.bdi_py_26_light_thumb.png",
       "file_id": "c816c2a5624f4ec5743b51c7e294571a"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "萌物玉桂狗-原po病涩-彩脆.bdi",
+      "thumb": "萌物玉桂狗-原po病涩-彩脆.bdi_py_26_light_thumb.png",
+      "full": "萌物玉桂狗-原po病涩-彩脆.bdi_py_26_light_thumb.png",
+      "file_id": "53707c9c63e7711da2ef6b0a6a3a3131"
     }
   ]
 }
