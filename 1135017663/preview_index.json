@@ -1,7 +1,7 @@
 {
   "qq_number": "319982228",
   "group_number": "1135017663",
-  "updated_at": "2026-12-02T02:24:06+00:00",
+  "updated_at": "2026-12-02T02:25:05+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -51,6 +51,13 @@
       "thumb": "天使梦境-彩闷.bds_py_26_light_thumb.png",
       "full": "天使梦境-彩闷.bds_py_26_light_thumb.png",
       "file_id": "c41f3e7c460621af0a167348a0b43af0"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "天使梦境-融闷.bds",
+      "thumb": "天使梦境-融闷.bds_py_26_light_thumb.png",
+      "full": "天使梦境-融闷.bds_py_26_light_thumb.png",
+      "file_id": "65cb1766cdfc95fa9d2561646a827db8"
     }
   ]
 }
