@@ -1,7 +1,7 @@
 {
   "qq_number": "319982228",
   "group_number": "870720324",
-  "updated_at": "2026-11-20T14:51:59+00:00",
+  "updated_at": "2026-12-05T08:16:35+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -37,6 +37,13 @@
       "thumb": "契心恋-原po病涩-融闷闷.bdi_py_26_light_thumb.png",
       "full": "契心恋-原po病涩-融闷闷.bdi_py_26_light_thumb.png",
       "file_id": "01cfb7f95995a28133bd8fcdbf429b77"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "契心恋-原po病涩-彩闷闷.bds",
+      "thumb": "契心恋-原po病涩-彩闷闷.bds_py_26_light_thumb.png",
+      "full": "契心恋-原po病涩-彩闷闷.bds_py_26_light_thumb.png",
+      "file_id": "a1970eb2171d96beb7dff823608f761d"
     }
   ]
 }
