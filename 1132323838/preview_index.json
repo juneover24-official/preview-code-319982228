@@ -1,7 +1,7 @@
 {
   "qq_number": "319982228",
   "group_number": "1132323838",
-  "updated_at": "2026-12-15T05:05:13+00:00",
+  "updated_at": "2026-12-15T06:51:44+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -9,6 +9,13 @@
       "thumb": "萌时期-彩闷.bdi_py_26_light_thumb.png",
       "full": "萌时期-彩闷.bdi_py_26_light_thumb.png",
       "file_id": "8397ee2a26e01248619a579f12918dc5"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "萌时期-彩闷.bds",
+      "thumb": "萌时期-彩闷.bds_py_26_light_thumb.png",
+      "full": "萌时期-彩闷.bds_py_26_light_thumb.png",
+      "file_id": "eabe93a8518ca06334a899d512f9adbb"
     }
   ]
 }
