@@ -1,7 +1,7 @@
 {
   "qq_number": "319982228",
   "group_number": "853059067",
-  "updated_at": "2026-12-17T08:42:58+00:00",
+  "updated_at": "2026-12-17T08:43:07+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -23,6 +23,13 @@
       "thumb": "一片孤岛-彩脆.bds_py_26_light_thumb.png",
       "full": "一片孤岛-彩脆.bds_py_26_light_thumb.png",
       "file_id": "3952f4c15cd6a2da79308ce08685e383"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "一片孤岛-彩单音.bds",
+      "thumb": "一片孤岛-彩单音.bds_py_26_light_thumb.png",
+      "full": "一片孤岛-彩单音.bds_py_26_light_thumb.png",
+      "file_id": "a1c0204e7668b3f6112df08c4487ebc3"
     }
   ]
 }
