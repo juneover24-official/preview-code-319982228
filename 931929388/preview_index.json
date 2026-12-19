@@ -1,7 +1,7 @@
 {
   "qq_number": "319982228",
   "group_number": "931929388",
-  "updated_at": "2026-12-19T09:04:34+00:00",
+  "updated_at": "2026-12-19T09:05:00+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -23,6 +23,13 @@
       "thumb": "草莓の夢-原po病涩-融闷.bdi_py_26_light_thumb.png",
       "full": "草莓の夢-原po病涩-融闷.bdi_py_26_light_thumb.png",
       "file_id": "6872f3d3768fe5283865be12095aab32"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "草莓の夢-原po病涩-融脆.bdi",
+      "thumb": "草莓の夢-原po病涩-融脆.bdi_py_26_light_thumb.png",
+      "full": "草莓の夢-原po病涩-融脆.bdi_py_26_light_thumb.png",
+      "file_id": "515530231cd73d50a0f340df221cd027"
     }
   ]
 }
