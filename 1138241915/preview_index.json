@@ -1,7 +1,7 @@
 {
   "qq_number": "319982228",
   "group_number": "1138241915",
-  "updated_at": "2026-12-21T11:11:15+00:00",
+  "updated_at": "2026-12-21T11:11:48+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -16,6 +16,13 @@
       "thumb": "青枝候鸟-无顶栏彩脆.bds_py_26_light_thumb.png",
       "full": "青枝候鸟-无顶栏彩脆.bds_py_26_light_thumb.png",
       "file_id": "87c7ea7d6e280963417c09aaa1f86b35"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "青枝候鸟-无顶栏彩闷.bds",
+      "thumb": "青枝候鸟-无顶栏彩闷.bds_py_26_light_thumb.png",
+      "full": "青枝候鸟-无顶栏彩闷.bds_py_26_light_thumb.png",
+      "file_id": "5fb6d7b389ddfbce6c4f58c9df40962d"
     }
   ]
 }
