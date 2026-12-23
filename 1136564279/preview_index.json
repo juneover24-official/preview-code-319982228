@@ -1,7 +1,7 @@
 {
   "qq_number": "319982228",
   "group_number": "1136564279",
-  "updated_at": "2026-12-23T13:51:54+00:00",
+  "updated_at": "2026-12-23T13:52:47+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -23,6 +23,13 @@
       "thumb": "电子废弃录-彩闷脆.bdi_py_26_light_thumb.png",
       "full": "电子废弃录-彩闷脆.bdi_py_26_light_thumb.png",
       "file_id": "7aabe80df3e760812371b04a228abaad"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "电子废弃录-彩特殊.bdi",
+      "thumb": "电子废弃录-彩特殊.bdi_py_26_light_thumb.png",
+      "full": "电子废弃录-彩特殊.bdi_py_26_light_thumb.png",
+      "file_id": "992a90cfa6bd2780f28e30011f2e5f8f"
     }
   ]
 }
